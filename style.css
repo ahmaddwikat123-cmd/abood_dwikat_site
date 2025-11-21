@@ -1,0 +1,62 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  background: url('assets/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: red;
+  overflow: hidden;
+}
+
+.enter-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgba(0,0,0,0.7);
+  color: red;
+}
+
+.enter-container h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.enter-container button {
+  padding: 15px 40px;
+  font-size: 1.5em;
+  cursor: pointer;
+  background-color: black;
+  color: red;
+  border: 2px solid red;
+  border-radius: 10px;
+}
+
+.main-container {
+  text-align: center;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.main-container h1 {
+  font-size: 4em;
+  color: red;
+  text-shadow: 0 0 20px black;
+}
+
+.main-container p {
+  font-size: 2em;
+  color: darkred;
+}
+
+.blood {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: red;
+  border-radius: 50%;
+  pointer-events: none;
+}
